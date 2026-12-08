@@ -1,0 +1,271 @@
+/*
+    style.css
+*/
+/*
+    global stylesheet for the bicycle theft website
+    this file controls the main layout colours spacing forms tables and responsive design
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef2f6;
+    color: #1f2933;
+    line-height: 1.6;
+}
+
+/* sets the main page width and keeps content centred */
+.container {
+    width: 92%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* styles the main site header */
+.siteHeader {
+    background: linear-gradient(135deg, #071d33, #123f63);
+    color: white;
+    padding: 28px 0;
+    margin-bottom: 34px;
+    border-bottom: 5px solid #f4c542;
+}
+
+/* places the title and navigation next to each other on larger screens */
+.headerFlex {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.siteHeader h1 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 0.3px;
+}
+
+.siteHeader p {
+    margin: 8px 0 0;
+    color: #dbeafe;
+    max-width: 680px;
+}
+
+/* styles the navigation links in the header */
+.mainNav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.mainNav a {
+    color: white;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.14);
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    transition: 0.2s ease;
+}
+
+.mainNav a:hover {
+    background: #f4c542;
+    color: #071d33;
+}
+
+/* styles the white content cards used across the website */
+.card {
+    background: white;
+    padding: 30px;
+    margin-bottom: 26px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+    border: 1px solid #d9e2ec;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #102a43;
+    font-size: 26px;
+}
+
+/* creates the three column feature layout on the homepage */
+.gridThree {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* styles the homepage feature cards */
+.featureCard {
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    border-top: 5px solid #123f63;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.07);
+}
+
+.featureCard h3 {
+    margin-top: 0;
+    color: #102a43;
+    font-size: 21px;
+}
+
+.featureCard p {
+    margin-bottom: 0;
+}
+
+/* styles buttons form buttons and submit inputs consistently */
+.btn,
+button,
+input[type="submit"] {
+    display: inline-block;
+    background: #123f63;
+    color: white;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 4px 6px 4px 0;
+    transition: 0.2s ease;
+}
+
+.btn:hover,
+button:hover,
+input[type="submit"]:hover {
+    background: #f4c542;
+    color: #071d33;
+}
+
+/* adds spacing between form fields */
+.formGroup {
+    margin-bottom: 16px;
+}
+
+/* makes form labels clear and easy to read */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #102a43;
+}
+
+/* gives all form controls the same basic style */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #bcccdc;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+/* highlights the active form field for usability */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #123f63;
+    box-shadow: 0 0 0 3px rgba(18, 63, 99, 0.15);
+}
+
+textarea {
+    min-height: 110px;
+}
+
+/* styles feedback messages shown after validation or database actions */
+.alert {
+    padding: 13px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+}
+
+.alertSuccess {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #b7dfc1;
+}
+
+.alertError {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #efb6bd;
+}
+
+/* styles data tables used for bike and report lists */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+th,
+td {
+    border: 1px solid #d9e2ec;
+    padding: 11px;
+    text-align: left;
+}
+
+th {
+    background: #102a43;
+    color: white;
+}
+
+/* adds alternating row shading to make tables easier to scan */
+tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+/* controls the size of uploaded bike images in tables */
+.bikeImage {
+    max-width: 160px;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid #d9e2ec;
+}
+
+/* styles the footer at the bottom of the page */
+.siteFooter {
+    background: #071d33;
+    color: white;
+    padding: 20px 0;
+    margin-top: 44px;
+    border-top: 5px solid #f4c542;
+}
+
+.siteFooter p {
+    margin: 0;
+}
+
+/* adjusts layout for tablets and phones */
+@media (max-width: 800px) {
+    .gridThree {
+        grid-template-columns: 1fr;
+    }
+
+    .headerFlex {
+        display: block;
+    }
+
+    .mainNav {
+        margin-top: 18px;
+    }
+
+    .siteHeader h1 {
+        font-size: 23px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+}
